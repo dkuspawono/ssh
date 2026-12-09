@@ -32,7 +32,7 @@ building SSH servers. The goal of the API was to make it as simple as using
  }
 
 ```
-This package was built by [@progrium](https://twitter.com/progrium) after working on nearly a dozen projects at Glider Labs using SSH and collaborating with [@shazow](https://twitter.com/shazow) (known for [ssh-chat](https://github.com/shazow/ssh-chat)).
+This package was built by [@progrium](https://x.com/progrium) after working on nearly a dozen projects at Glider Labs using SSH and collaborating with [@shazow](https://x.com/shazow) (known for [ssh-chat](https://github.com/shazow/ssh-chat)).
 
 ## Examples
 
@@ -90,7 +90,7 @@ Become a sponsor and get your logo on our README on Github with a link to your s
 <a href="https://opencollective.com/ssh/sponsor/27/website" target="_blank"><img src="https://opencollective.com/ssh/sponsor/27/avatar.svg"></a>
 <a href="https://opencollective.com/ssh/sponsor/28/website" target="_blank"><img src="https://opencollective.com/ssh/sponsor/28/avatar.svg"></a>
 <a href="https://opencollective.com/ssh/sponsor/29/website" target="_blank"><img src="https://opencollective.com/ssh/sponsor/29/avatar.svg"></a>
-
+🛸
 ## License
 
 [BSD](LICENSE)
